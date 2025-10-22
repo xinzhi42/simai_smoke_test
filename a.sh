@@ -1,0 +1,1 @@
+AS_SEND_LAT=3 /home/dell/sjw/simulator/bin/SimAI_simulator -t 16 -w /home/dell/sjw/simulator/output/smoke_test_extra_13/high_load.txt -n /home/dell/sjw/simulator/output/smoke_test_extra_13/FatTree_k16_1024g_8gps_400Gbps_H100 -c /home/dell/sjw/simulator/output/smoke_test_extra_13/SimAI.conf > /home/dell/sjw/simulator/output/smoke_test_extra_13/output.log 2>&1
